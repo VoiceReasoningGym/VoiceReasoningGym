@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use VoiceReasoningGym, please cite it as below."
+title: "VoiceReasoningGym: Spoken Cooperative Reasoning Environments with Blind Tools"
+authors:
+  - name: "VoiceReasoningGym contributors"
+type: software
+license: Apache-2.0
+repository-code: "https://github.com/VoiceReasoningGym/VoiceReasoningGym"
+version: "1.0.0"
+date-released: "2026-12-23"
